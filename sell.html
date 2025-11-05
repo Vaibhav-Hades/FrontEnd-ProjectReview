@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FarmConnect - Sell Produce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">🌿 FarmConnect</div>
+    <a href="index.html">Home</a>
+    <a href="sell.html">Sell</a>
+  </nav>
+
+  <section class="form-section">
+    <div class="form-container">
+      <h1>Sell Your Farm Produce</h1>
+      <p>Fill in your details below to connect with global buyers.</p>
+      <form id="productForm">
+        <h2>Farmer Information</h2>
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" required />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" required />
+        </div>
+        <div class="form-group">
+          <label>Contact Number</label>
+          <input type="tel" required />
+        </div>
+        <div class="form-group">
+          <label>Location</label>
+          <input type="text" required />
+        </div>
+
+        <h2>Product Details</h2>
+        <div class="form-group">
+          <label>Product Name</label>
+          <input type="text" required />
+        </div>
+        <div class="form-group">
+          <label>Category</label>
+          <select required>
+            <option>Vegetables</option>
+            <option>Fruits</option>
+            <option>Grains</option>
+            <option>Dairy</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Quantity (kg/units)</label>
+          <input type="number" required />
+        </div>
+        <div class="form-group">
+          <label>Price per Unit (₹)</label>
+          <input type="number" required />
+        </div>
+        <div class="form-group">
+          <label>Upload Product Image</label>
+          <input type="file" accept="image/*" />
+        </div>
+
+        <h2>Market Access</h2>
+        <div class="form-group">
+          <label>Delivery Option</label>
+          <select required>
+            <option>Self Delivery</option>
+            <option>Pickup by Buyer</option>
+            <option>Courier</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <textarea rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Product</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
